@@ -337,3 +337,39 @@ h3 { font-size: 22px; line-height: 1.15; letter-spacing: -0.01em; }
   .post-nav a { max-width: 100%; }
   .masonry { columns: 1; }
 }
+
+/* ---------- 갤러리: 기울어진 사진 판 ---------- */
+.g-stage { position: relative; height: 100svh; min-height: 620px; overflow: hidden; background: var(--mist); perspective: 1500px; --fade: 1; }
+.g-plane { position: absolute; inset: -22% -16%; display: flex; gap: 18px; transform-style: preserve-3d; transform: rotateX(var(--rx, 8deg)) rotateY(var(--ry, 0deg)) rotateZ(-3deg) scale(var(--s, 1)); will-change: transform; opacity: var(--fade); }
+.g-col { flex: 1 1 0; min-width: 0; overflow: hidden; transform: rotateY(calc((var(--i) - 3) * -5deg)); }
+.g-track { display: flex; flex-direction: column; will-change: transform; animation: g-up var(--dur) linear infinite; }
+.g-track.down { animation-name: g-down; }
+.g-set { display: flex; flex-direction: column; gap: 18px; padding-bottom: 18px; }
+.g-set img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--frost); user-select: none; }
+@keyframes g-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+@keyframes g-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+.g-stage.paused .g-track { animation-play-state: paused; }
+.g-center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; opacity: var(--fade); }
+.g-btn { pointer-events: auto; background: var(--midnight-ink); color: #fff; text-decoration: none; padding: 16px 30px; border-radius: 9999px; font-size: 15px; box-shadow: 0 10px 30px rgba(6, 27, 49, 0.28); transition: transform .2s, background .2s; }
+.g-btn:hover { background: var(--indigo-ink); transform: translateY(-2px); }
+.g-pause { position: absolute; left: 24px; bottom: 24px; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 0; border-radius: 9999px; background: rgba(255, 255, 255, 0.92); color: var(--midnight-ink); font: inherit; font-size: 13px; cursor: pointer; }
+.g-pause:hover { background: #fff; }
+.g-pause-icon { font-size: 9px; letter-spacing: -1px; }
+.g-hint { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); padding: 8px 16px; border-radius: 9999px; background: rgba(255, 255, 255, 0.92); color: var(--slate); font-size: 13px; white-space: nowrap; opacity: var(--fade); pointer-events: none; }
+.g-open h2 { max-width: 760px; margin-bottom: 20px; }
+.g-open .lead { max-width: 680px; margin-bottom: 48px; }
+.g-grid a { cursor: zoom-in; }
+.g-grid img { transition: transform .5s; }
+.g-grid a:hover img { transform: scale(1.03); }
+.g-lightbox { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: rgba(6, 27, 49, 0.92); }
+.g-lightbox > img { max-width: 88vw; max-height: 84vh; border-radius: 6px; object-fit: contain; }
+.g-x, .g-nav { position: absolute; border: 0; background: rgba(255, 255, 255, 0.14); color: #fff; cursor: pointer; border-radius: 9999px; width: 44px; height: 44px; font-size: 22px; line-height: 1; }
+.g-x:hover, .g-nav:hover { background: rgba(255, 255, 255, 0.28); }
+.g-x { top: 20px; right: 20px; font-size: 16px; }
+.g-nav { top: 50%; transform: translateY(-50%); font-size: 30px; padding-bottom: 4px; }
+.g-nav.prev { left: 20px; }
+.g-nav.next { right: 20px; }
+.g-count { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); color: rgba(255, 255, 255, 0.7); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { .g-track { animation: none; } .g-hint { display: none; } }
+@media (max-width: 960px) { .g-plane { inset: -22% -40%; } .g-col:nth-child(n+6) { display: none; } }
+@media (max-width: 720px) { .g-plane { inset: -22% -55%; gap: 12px; } .g-set { gap: 12px; padding-bottom: 12px; } .g-col:nth-child(n+5) { display: none; } .g-pause { left: 16px; bottom: 16px; } .g-hint { display: none; } .g-nav.prev { left: 8px; } .g-nav.next { right: 8px; } }

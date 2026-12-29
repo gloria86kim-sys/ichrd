@@ -1,15 +1,16 @@
 {
   "images": [
-    "/images/gallery-18.jpg",
-    "/images/gallery-21.jpg",
-    "/images/gallery-22.jpg",
-    "/images/gallery-23.jpg",
-    "/images/gallery-24.jpg",
-    "/images/gallery-25.jpg",
-    "/images/gallery-26.jpg",
-    "/images/gallery-27.jpg"
-  ],
-  "texts": [
-    "ICHRD 갤러리"
+    { "src": "/images/gallery-21.jpg", "alt": "창의인재개발연구소 포럼 단체 사진" },
+    { "src": "/images/book-cover.jpg", "alt": "『사람이 묻고, AI로 확장하는 디자인 씽킹 Co-creation』 표지" },
+    { "src": "/images/gallery-22.jpg", "alt": "창의인재개발연구소 포럼 현장 단체 사진" },
+    { "src": "/images/activities-31.jpg", "alt": "국제학술대회 참석자 단체 사진" },
+    { "src": "/images/gallery-23.jpg", "alt": "포럼 패널 토론 현장" },
+    { "src": "/images/activities-29.png", "alt": "융합교육 티칭 팁스 가이드북" },
+    { "src": "/images/gallery-24.jpg", "alt": "Global Innovation Insights Forum 단체 사진" },
+    { "src": "/images/activities-30.jpg", "alt": "교육 워크숍 현장" },
+    { "src": "/images/gallery-25.jpg", "alt": "포럼 참석자 단체 사진" },
+    { "src": "/images/activities-32.png", "alt": "디자인 씽킹 워크숍 결과물 벽" },
+    { "src": "/images/gallery-26.jpg", "alt": "AI 시대 교육을 주제로 한 토론 현장" },
+    { "src": "/images/gallery-27.jpg", "alt": "포럼 발표 현장" }
   ]
 }
