@@ -87,6 +87,7 @@ h3 { font-size: 22px; line-height: 1.15; letter-spacing: -0.01em; }
   border-bottom: 1px solid var(--frost);
 }
 .brand { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.brand-logo { display: block; height: 40px; width: auto; }
 .brand-mark { font-size: 21px; font-weight: 400; letter-spacing: -0.02em; color: var(--midnight-ink); }
 .brand-name { font-size: 13px; color: var(--slate); }
 .nav { display: flex; gap: 8px; }
@@ -304,6 +305,7 @@ h3 { font-size: 22px; line-height: 1.15; letter-spacing: -0.01em; }
 @media (max-width: 1100px) {
   .nav a { padding: 8px 9px; font-size: 13px; }
   .brand-name { display: none; }
+  .brand-logo { height: 32px; }
 }
 @media (max-width: 960px) {
   :root { --section-gap: 72px; }

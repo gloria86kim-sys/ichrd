@@ -8,8 +8,7 @@ export default function Header() {
   return (
     <header className="header">
       <Link href="/" className="brand" onClick={() => setOpen(false)}>
-        <span className="brand-mark">ICHRD</span>
-        <span className="brand-name">{site.name}</span>
+        <img className="brand-logo" src="/images/logo.png" alt={`${site.name} ICHRD`} height="40" />
       </Link>
       <button className="menu-btn" aria-expanded={open} aria-label="메뉴" onClick={() => setOpen(!open)}>
         <span /><span />
