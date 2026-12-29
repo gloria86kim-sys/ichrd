@@ -1,5 +1,5 @@
 import PageHead from "@/components/PageHead";
-import { site, stats, values } from "@/data/site";
+import { site, stats, values, activities } from "@/data/site";
 
 export const metadata = { title: "ICHRD 이야기" };
 
@@ -30,6 +30,16 @@ export default function About() {
               <div key={v.title} className="value"><span className="num">0{i + 1}</span><h3>{v.title}</h3><p>{v.desc}</p></div>
             ))}
           </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container cards3">
+          {activities.map((a) => (
+            <div key={a.title} className="card">
+              <h3>{a.title} <small>{a.en}</small></h3>
+              <ul>{a.items.map((it) => <li key={it}>{it}</li>)}</ul>
+            </div>
+          ))}
         </div>
       </section>
     </>
