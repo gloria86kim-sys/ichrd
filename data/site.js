@@ -20,8 +20,7 @@ export const nav = [
   { href: "/about/", label: "ICHRD 이야기" },
   { href: "/history/", label: "연혁" },
   { href: "/people/", label: "사람들" },
-  { href: "/activities/", label: "ICHRD 활동" },
-  { href: "/archives/", label: "ICHRD 여정" },
+  { href: "/archives/", label: "ICHRD 활동" },
   { href: "/gallery/", label: "갤러리" },
 ];
 

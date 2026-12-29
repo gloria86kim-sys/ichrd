@@ -91,8 +91,8 @@ export default function Home() {
         <div className="container">
           <div className="row-between">
             <div>
-              <p className="eyebrow">Journey</p>
-              <h2>ICHRD 여정</h2>
+              <p className="eyebrow">Activities</p>
+              <h2>ICHRD 활동</h2>
             </div>
             <Link href="/archives/" className="pill outline">전체 보기 →</Link>
           </div>

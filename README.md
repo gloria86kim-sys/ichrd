@@ -4,7 +4,7 @@ Next.js 정적 내보내기(`output: "export"`) → GitHub Pages 배포.
 
 ## 내용 수정
 - 모든 문구: `data/site.js`
-- 게시글(ICHRD 여정): `content/archives/`에 `.md` 파일 하나 = 글 하나.
+- 게시글(ICHRD 활동): `content/archives/`에 `.md` 파일 하나 = 글 하나.
   기존 파일을 복사해 맨 위 `title`, `date`, `thumb`, `summary`와 본문을 바꾸면 새 글이 됩니다.
   파일 이름이 주소가 됩니다 (예: `2026-forum.md` → `/archives/2026-forum/`).
 - 갤러리 사진: `public/images/`에 넣고 `content/gallery.json`의 `images`에 경로 추가

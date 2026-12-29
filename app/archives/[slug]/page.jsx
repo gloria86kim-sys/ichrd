@@ -24,7 +24,7 @@ export default async function Post({ params }) {
     <>
       <section className="page-head post-head">
         <div className="container narrow">
-          <Link href="/archives/" className="back">← ICHRD 여정</Link>
+          <Link href="/archives/" className="back">← ICHRD 활동</Link>
           <div className="post-meta light">
             {post.category && <span className="tag">{post.category}</span>}
             <time>{post.date}</time>
