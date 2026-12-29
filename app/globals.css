@@ -263,10 +263,11 @@ h3 { font-size: 22px; line-height: 1.15; letter-spacing: -0.01em; }
 .masonry img { width: 100%; display: block; }
 
 /* ---------- 인사말 ---------- */
+.greeting .lead { margin-top: 0; }
 .greeting p { margin-bottom: 20px; color: var(--steel); }
 .greeting .lead { color: var(--midnight-ink); }
 .greeting .sign { margin-top: 32px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; color: var(--midnight-ink); }
-.greeting-photo { display: block; width: 100%; max-width: 420px; height: auto; margin-top: 32px; border-radius: var(--radius); }
+.greeting-photo { display: block; width: 100%; max-width: 420px; height: auto; margin-top: 0; border-radius: var(--radius); }
 /* 손글씨 서명 (벡터) */
 .greeting .signature { display: block; width: 112px; height: auto; }
 

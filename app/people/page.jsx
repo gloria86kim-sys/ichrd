@@ -8,10 +8,12 @@ export default function People() {
     <>
       <PageHead eyebrow="ICHRD People" title="ICHRD 사람들" desc="교육학·경영학·역사·공학 등 다양한 분야의 전문가가 함께 합니다." />
       <section className="section">
+        <div className="container">
+          <p className="eyebrow">Greeting</p>
+          <h2 style={{ marginBottom: 40 }}>연구소장 인사말</h2>
+        </div>
         <div className="container split">
           <div>
-            <p className="eyebrow">Greeting</p>
-            <h2>연구소장 인사말</h2>
             {greeting.photo && (
               <img className="greeting-photo" src={greeting.photo} alt={greeting.photoAlt} width="472" height="571" />
             )}
